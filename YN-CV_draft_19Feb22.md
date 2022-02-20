@@ -20,7 +20,7 @@ Obtaine a position as an aspiring Cybersecurity Professional with the objective 
 ### TECHNICAL SKILLS
 Skills and Tools: Consectetuer, adipiscing, elit, sed, diam, nonummy, nibh Lorem, ipsum, dolor, sit, amet, consectetuer, adipiscing, elit, sed, diam, nonummy, nibh
 Languages: 
-* English	Ukrainian	
+* English and Ukrainian	
 * Russian – fluent written and spoken
 * Polish - intermediate comprehension and basic conversation
 
